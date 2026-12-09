@@ -1,5 +1,5 @@
 // LESSON 6: Objects (grouping related information)
-// Run with:  node objects.js
+// Run with:  node 06-objects.js
 
 // An array is a list:      ['Asha', 30, 'Chennai']   <- which one is the age?
 // An object gives each value a NAME (called a "key"), so it's clear.

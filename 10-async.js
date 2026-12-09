@@ -1,5 +1,5 @@
 // LESSON 10: async / await (waiting for slow things)
-// Run with:  node async.js
+// Run with:  node 10-async.js
 //
 // Why testers need this: in Playwright, opening a page, clicking, typing...
 // all TAKE TIME. Every one of those lines starts with `await`.

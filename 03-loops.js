@@ -1,5 +1,5 @@
 // LESSON 3: Loops (repeating code)
-// Run with:  node loops.js
+// Run with:  node 03-loops.js
 
 // --- Without a loop: lots of repeated lines ---
 // console.log(1);

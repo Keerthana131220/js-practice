@@ -1,5 +1,5 @@
 // LESSON 9: Strings (working with text)
-// Run with:  node strings.js
+// Run with:  node 09-strings.js
 //
 // Why testers need this: in Playwright you constantly check text on a page,
 // build URLs, and compare messages like 'Welcome, Asha!'.

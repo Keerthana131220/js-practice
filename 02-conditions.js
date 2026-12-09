@@ -1,5 +1,5 @@
 // LESSON 2: Making decisions with if / else
-// Run this file with:  node conditions.js
+// Run this file with:  node 02-conditions.js
 
 // --- Example 1: basic if / else ---
 const raining = true;

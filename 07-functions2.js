@@ -1,5 +1,5 @@
 // LESSON 7: More about functions
-// Run with:  node functions2.js
+// Run with:  node 07-functions2.js
 
 // --- Example 1: default values ---
 // If you don't pass a name, it uses 'friend' instead.

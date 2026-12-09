@@ -1,5 +1,5 @@
 // LESSON 5: Functions (reusable code)
-// Run with:  node functions.js
+// Run with:  node 05-functions.js
 
 // --- Example 1: a simple function ---
 // Step 1: MAKE the function (nothing runs yet)

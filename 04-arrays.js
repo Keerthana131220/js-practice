@@ -1,5 +1,5 @@
 // LESSON 4: Arrays (lists)
-// Run with:  node arrays.js
+// Run with:  node 04-arrays.js
 
 // --- Example 1: making a list ---
 const fruits = ['apple', 'banana', 'mango'];

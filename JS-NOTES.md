@@ -43,7 +43,7 @@ JavaScript runs top to bottom, so a variable must be created before you use it.
 | Block | Revise | How | Time |
 |---|---|---|---|
 | 1 | JS basics (Lessons 1–9) | Read notes sections 1–9, then run each file and predict the output **before** pressing Enter | 1.5 h |
-| 2 | JS for Playwright (10–14) | Re-run `async.js`, `destructuring.js`, `import-export/main.mjs`, `classes.js`, `try-catch.js`. Re-type one example from each without looking | 1.5 h |
+| 2 | JS for Playwright (10–14) | Re-run `10-async.js`, `11-destructuring.js`, `12-import-export/main.mjs`, `13-classes.js`, `14-try-catch.js`. Re-type one example from each without looking | 1.5 h |
 | 3 | Playwright (lessons 1–2) | Run `npm run ui` and click through each test. Do the `02-my-practice.spec.js` exercises | 1 h |
 | 4 | Interview Q&A | Cover the answers and say them out loud, starting with the ⭐ ones. Mark any you couldn't answer | 1 h |
 
@@ -52,24 +52,24 @@ Practice site for Sat/Sun: https://www.saucedemo.com (user `standard_user`, pass
 ### Stage 1: JavaScript basics ✅
 | # | Lesson | File | Status |
 |---|---|---|---|
-| 1 | Variables and types | [hello.js](hello.js), [type.js](type.js) | ✅ |
-| 2 | Conditions (`if`/`else`) | [conditions.js](conditions.js) | ✅ |
-| 3 | Loops | [loops.js](loops.js) | ✅ |
-| 4 | Arrays | [arrays.js](arrays.js) | ✅ |
-| 5 | Functions | [functions.js](functions.js) | ✅ |
-| 6 | Objects | [objects.js](objects.js) | ✅ |
-| 7 | More functions (arrow, default, scope) | [functions2.js](functions2.js) | ✅ |
-| 8 | Array methods | [array-methods.js](array-methods.js) | ✅ |
-| 9 | Strings | [strings.js](strings.js) | ✅ |
+| 1 | Variables and types | [01-hello.js](01-hello.js), [01-type.js](01-type.js) | ✅ |
+| 2 | Conditions (`if`/`else`) | [02-conditions.js](02-conditions.js) | ✅ |
+| 3 | Loops | [03-loops.js](03-loops.js) | ✅ |
+| 4 | Arrays | [04-arrays.js](04-arrays.js) | ✅ |
+| 5 | Functions | [05-functions.js](05-functions.js) | ✅ |
+| 6 | Objects | [06-objects.js](06-objects.js) | ✅ |
+| 7 | More functions (arrow, default, scope) | [07-functions2.js](07-functions2.js) | ✅ |
+| 8 | Array methods | [08-array-methods.js](08-array-methods.js) | ✅ |
+| 9 | Strings | [09-strings.js](09-strings.js) | ✅ |
 
 ### Stage 2: JavaScript needed for Playwright (Fri)
 | # | Topic | Why Playwright needs it | Status |
 |---|---|---|---|
-| 10 | **async / await** ⭐ ([async.js](async.js)) | Every Playwright line uses `await` | ✅ |
-| 11 | Destructuring ([destructuring.js](destructuring.js)) | `async ({ page }) => {...}` | ✅ |
-| 12 | import / export ([import-export/main.mjs](import-export/main.mjs)) | `import { test, expect } from '@playwright/test'` | ✅ |
-| 13 | Classes ([classes.js](classes.js)) | Page Object Model | ✅ |
-| 14 | try / catch ([try-catch.js](try-catch.js)) | handling errors | ✅ |
+| 10 | **async / await** ⭐ ([10-async.js](10-async.js)) | Every Playwright line uses `await` | ✅ |
+| 11 | Destructuring ([11-destructuring.js](11-destructuring.js)) | `async ({ page }) => {...}` | ✅ |
+| 12 | import / export ([12-import-export/main.mjs](12-import-export/main.mjs)) | `import { test, expect } from '@playwright/test'` | ✅ |
+| 13 | Classes ([13-classes.js](13-classes.js)) | Page Object Model | ✅ |
+| 14 | try / catch ([14-try-catch.js](14-try-catch.js)) | handling errors | ✅ |
 
 ### Stage 3: Playwright basics (Sat)
 📁 Playwright project: `c:\Users\Keerthana\playwright-practice` (open it in VS Code with File → Open Folder)

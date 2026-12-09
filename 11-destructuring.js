@@ -1,5 +1,5 @@
 // LESSON 11: Destructuring and spread (unpacking objects and arrays)
-// Run with:  node destructuring.js
+// Run with:  node 11-destructuring.js
 //
 // Why testers need this: every Playwright test starts like this:
 //     test('login', async ({ page }) => { ... })

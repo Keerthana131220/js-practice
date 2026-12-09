@@ -1,5 +1,5 @@
 // LESSON 14: try / catch (handling errors without crashing)
-// Run with:  node try-catch.js
+// Run with:  node 14-try-catch.js
 //
 // Why testers need this: when a Playwright check fails, it THROWS an error.
 // That error is how Playwright knows the test failed. Understanding errors

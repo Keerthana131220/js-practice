@@ -1,5 +1,5 @@
 // LESSON 13: Classes (templates for making objects)
-// Run with:  node classes.js
+// Run with:  node 13-classes.js
 //
 // Why testers need this: the Page Object Model (POM), used in almost every
 // Playwright job, is ONE CLASS PER PAGE of the website:

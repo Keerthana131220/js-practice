@@ -1,5 +1,5 @@
 // LESSON 8: Array methods (forEach, map, filter, find, reduce)
-// Run with:  node array-methods.js
+// Run with:  node 08-array-methods.js
 
 // Each of these methods takes a FUNCTION and runs it on every item in the list.
 // That function is called a "callback". Arrow functions make it short.

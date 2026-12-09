@@ -1,11 +1,11 @@
 // LESSON 12: import / export (sharing code between files)
-// Run with:  node import-export/main.mjs
+// Run with:  node 12-import-export/main.mjs
 //
 // Why testers need this: every Playwright test file starts with
 //     import { test, expect } from '@playwright/test';
 // and real projects split code into many files: tests/, pages/, test-data/.
 //
-// This lesson uses 3 files in the modules/ folder:
+// This lesson uses 3 files in the 12-import-export/ folder:
 //   helpers.mjs  -> exports small helper functions
 //   users.mjs    -> exports test data
 //   main.mjs     -> THIS file, imports and uses them
